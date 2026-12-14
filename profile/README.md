@@ -1,11 +1,11 @@
-<a href="https://kontenstudio.agency">
+<a href="https://kontenstudio.id">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-    <img src="banner-light.png" width="100%" alt="Konten Studio: Your social media, handled. An AI-run content studio, and the content app we build in public.">
+    <img src="banner-light.png" width="100%" alt="Konten Studio: Your AI content team. Six AI agents plan, write, design and schedule your posts. You just approve.">
   </picture>
 </a>
 
-**Konten Studio** is an AI-run content studio. Our agents draft the posts in your voice, you OK them, and they go out on schedule. We build the app behind it in public. → [kontenstudio.agency](https://kontenstudio.agency)
+**Konten Studio** is your AI content team: one app, six AI agents. They plan, write, design and schedule your posts on Instagram, TikTok, Threads, LinkedIn, Facebook and YouTube. You give the direction and approve. Early access for founders and small businesses. → [kontenstudio.id](https://kontenstudio.id)
 
 ### Open tools for agent users
 
@@ -20,5 +20,5 @@ All of them are agent skills for Claude Code, Codex, opencode and any agent that
 
 ### Talk to us
 
-<a href="https://kontenstudio.agency/book"><img src="https://img.shields.io/badge/Book_a_15--min_call-kontenstudio.agency-E8511F?style=for-the-badge&labelColor=0B0B0B" alt="Book a 15-minute call"></a>
+<a href="https://kontenstudio.id/book"><img src="https://img.shields.io/badge/Book_a_15--min_walkthrough-kontenstudio.id-E8511F?style=for-the-badge&labelColor=0B0B0B" alt="Book a 15-minute walkthrough"></a>
 <a href="https://www.threads.com/@konten_studio"><img src="https://img.shields.io/badge/Threads-@konten__studio-0B0B0B?style=for-the-badge&logo=threads&logoColor=white" alt="Threads @konten_studio"></a>
